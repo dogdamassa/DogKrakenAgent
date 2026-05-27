@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# build outputs
+**/dist/
+**/*.tsbuildinfo
+
+# local config + ledger (per-user runtime state)
+.marketmind/
+.claude/
+.codex-study/
+
+# env
+.env
+.env.local
+
+# editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+logs/*.jsonl
+
+# vite
+**/.vite/

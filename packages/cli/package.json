@@ -1,0 +1,23 @@
+{
+  "name": "@marketmind/cli",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "marketmind": "dist/index.js",
+    "mm": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "@marketmind/agents": "*",
+    "@marketmind/core": "*",
+    "@marketmind/server": "*",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5"
+  }
+}

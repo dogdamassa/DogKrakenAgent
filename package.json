@@ -1,0 +1,37 @@
+{
+  "name": "marketmind",
+  "version": "0.0.1",
+  "private": true,
+  "description": "DogKrakenAgent - supervised DOG strategy dashboard with multi-agent council, Kraken CLI paper trading, futures hedge, and L1/CEX arbitrage",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -b && npm --workspace @marketmind/dashboard run build",
+    "build:cli": "tsc -b",
+    "build:dashboard": "npm --workspace @marketmind/dashboard run build",
+    "dev:dashboard": "npm --workspace @marketmind/dashboard run dev",
+    "serve": "tsx packages/cli/src/index.ts serve",
+    "typecheck": "tsc -b",
+    "mm": "tsx packages/cli/src/index.ts",
+    "marketmind": "tsx packages/cli/src/index.ts"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "execa": "^9.5.0",
+    "express": "^4.21.0",
+    "zod": "^3.23.8"
+  }
+}
